@@ -102,6 +102,8 @@ img{display:block;max-width:100%}
 .card .d{color:var(--muted);font-size:15px;line-height:1.5}
 .card.now{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--accent-soft)}
 .card.wide{grid-column:1/-1}
+.card .big{padding:8px 0 6px}
+.card .big b{font-size:clamp(30px,4vw,44px)}
 .card.now:hover{transform:none;background:var(--accent-soft)}
 .badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--accent);white-space:nowrap}
 .badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s ease-in-out infinite}
@@ -294,7 +296,7 @@ footer .note{color:var(--muted);max-width:52ch;font-size:18px}
         <h2>And I'm still shipping on the side</h2>
         <p>Tiny Days is out in the world, two more are in the works, and the rest I've shipped lately, mostly because I wanted them to exist.</p>
         <div class="cards">
-          <a class="card now wide" href="https://tinydays.xyz"><div class="top"><span class="n">Tiny Days</span><span class="badge">Launched</span></div><span class="d">A mood tracker with a tiny animal friend who feels your day with you, and a circle of your people. Out now on iPhone and Android, rated 5.0 on Google Play, and its first GIF pack passed 420K views on Giphy.</span><span class="t">Swift · Kotlin · Cloudflare Workers</span></a>
+          <a class="card now wide" href="https://tinydays.xyz"><div class="top"><span class="n">Tiny Days</span><span class="badge">Launched</span></div><span class="d">A mood tracker with a tiny animal friend who feels your day with you, and a circle of your people. Launched in December 2026 on iPhone and Android.</span><div class="big"><div><b class="acc" data-count="106">106</b><span class="mono">accounts in 30 days</span></div><div><b data-count="859.5" data-dec="1" data-suffix="K">859.5K</b><span class="mono">views on Giphy</span></div><div><b data-count="5" data-dec="1">5.0</b><span class="mono">on Google Play</span></div></div><span class="t">Swift · Kotlin · Cloudflare Workers</span></a>
           <a class="card now" href="https://github.com/Ash20pk/blood-blackbox"><div class="top"><span class="n">Blackbox</span><span class="badge">Building now</span></div><span class="d">A flight recorder for Blood web servers. When a request crashes, replay that exact request on your own machine.</span><span class="t">Blood</span></a>
           <a class="card now" href="https://github.com/Ash20pk/pulse-blood"><div class="top"><span class="n">Pulse</span><span class="badge">Building now</span></div><span class="d">A complete animated UI kit written in Blood: 219 pieces, 27 of them for React too.</span><span class="t">Blood · React</span></a>
           <a class="card" href="https://github.com/Ash20pk/agentrm"><div class="top"><span class="n">AgentRM</span><span class="arrow">↗</span></div><span class="d">A resource manager for coding agents on your Mac: heavy work asks for memory first and cleans up after itself.</span><span class="t">Go</span></a>
@@ -307,7 +309,6 @@ footer .note{color:var(--muted);max-width:52ch;font-size:18px}
         <div class="contrib">
           <div class="contrib-top">
             <div><b>4,269</b><span>contributions in 2026</span></div>
-            <div><b>6,378</b><span>in total since 2021</span></div>
           </div>
           <div class="cal-wrap"><div class="cal" id="cal"></div></div>
           <div class="contrib-foot">
